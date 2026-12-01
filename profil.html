@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon profil | Club de natation</title>
+<meta name="description" content="Maquette de site pour un club de natation (exemple)">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F1F4F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07111E" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="style.css?v=20261130-1">
+<script>document.documentElement.classList.add('js');try{var t=JSON.parse(localStorage.getItem('club-theme'));if(t&&t.css){var s=document.createElement('style');s.id='theme-perso';s.textContent=t.css;document.head.appendChild(s)}}catch(e){}</script>
+</head>
+<body>
+<a class="aller" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete-barre">
+    <a class="marque" href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/logo-blanc.svg">
+        <img src="images/logo.svg" alt="" width="120" height="120">
+      </picture>
+      <span class="marque-nom">Club de natation</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg><span>Menu</span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <ul class="menu-liens">
+        <li class="m-accueil"><a href="index.html">Accueil</a></li>
+        <li><details class="menu-groupe"><summary>Le club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe"><summary>Saison 2026/27<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+            <li><a href="horaires.html">Horaires entraînements</a></li>
+            <li><a href="calendrier.html">Calendrier</a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe droite"><summary>Articles et photos<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="articles.html">Articles</a></li>
+            <li><details class="menu-saison" open><summary>Photos 2026/2027<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+              <ul class="sous-saison">
+                <li><a href="photos.html">Tous les albums</a></li>
+              </ul></details></li>
+          </ul></details></li>
+        <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+        <li class="compte"><details class="menu-groupe droite"><summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Compte<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="profil.html" aria-current="page">Mon profil</a></li>
+            <li><a href="admin.html">Administration</a></li>
+            <li><a href="connexion.html">Connexion</a></li>
+            <li><a href="creer-un-compte.html">Créer un compte</a></li>
+          </ul></details></li>
+      </ul>
+      <div class="menu-compte">
+        <a class="bouton bouton-ligne" href="profil.html" aria-current="page"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Mon profil</a>
+        <a class="bouton bouton-ligne" href="admin.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Administration</a>
+        <a class="bouton bouton-ligne" href="connexion.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M141.66,133.66l-40,40a8,8,0,0,1-11.32-11.32L116.69,136H24a8,8,0,0,1,0-16h92.69L90.34,93.66a8,8,0,0,1,11.32-11.32l40,40A8,8,0,0,1,141.66,133.66ZM200,32H136a8,8,0,0,0,0,16h56V208H136a8,8,0,0,0,0,16h64a8,8,0,0,0,8-8V40A8,8,0,0,0,200,32Z"/></svg>Connexion</a>
+        <a class="bouton bouton-ligne" href="creer-un-compte.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg>Créer un compte</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="profil" aria-labelledby="t-profil">
+  <div class="conteneur">
+    <div class="profil-couverture">
+      <picture>
+        <source media="(max-width: 899.98px)" srcset="images/photo-exemple.svg" width="720" height="900">
+        <img src="images/photo-exemple.svg" alt="" width="1600" height="900" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="profil-entete">
+      <div class="profil-avatar profil-initiales" role="img" aria-label="Photo de profil : les initiales PN"><span aria-hidden="true">PN</span></div>
+      <div class="profil-identite">
+        <h1 id="t-profil">Prénom Nom</h1>
+        <p class="profil-slogan">Compte personnel</p>
+        <ul class="profil-meta">
+          <li>Club de natation</li>
+          <li>Saison 2026/2027</li>
+        </ul>
+      </div>
+      <div class="profil-actions" data-partie="boutons">
+        <a class="bouton bouton-plein" href="inscriptions.html" data-champ="profil-continuer"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg>Continuer mon inscription</a>
+        <a class="bouton bouton-ligne" href="connexion.html" data-champ="profil-deconnecter">Se déconnecter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="conteneur profil-corps">
+  <div class="profil-texte">
+    <p class="note-maquette" role="note"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></svg><span>Exemple de profil : ces informations sont fictives et rien n'est enregistré (maquette).</span></p>
+    <section aria-labelledby="t-inscription" data-partie="parcours">
+      <h2 class="titre-bloc petit" id="t-inscription" data-champ="parcours-titre">Mon inscription 2026/2027</h2>
+      <ol class="parcours" data-liste="etapes">
+        <li class="fait">
+          <span class="parcours-marque" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>
+          <span class="parcours-texte" data-champ="etape-texte[0]">Test avec l'entraîneur<span class="sr"> (fait)</span></span>
+        </li>
+        <li class="fait">
+          <span class="parcours-marque" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>
+          <span class="parcours-texte" data-champ="etape-texte[1]">Création du compte<span class="sr"> (fait)</span></span>
+        </li>
+        <li class="en-cours" aria-current="step">
+          <span class="parcours-marque" aria-hidden="true">3</span>
+          <span class="parcours-texte" data-champ="etape-texte[2]">Formulaire en ligne, puis formulaire FFN rempli et renvoyé avec les justificatifs<span class="sr"> (étape en cours)</span></span>
+        </li>
+        <li>
+          <span class="parcours-marque" aria-hidden="true">4</span>
+          <span class="parcours-texte" data-champ="etape-texte[3]">Vérification du dossier, puis règlement de la cotisation<span class="sr"> (à venir)</span></span>
+        </li>
+        <li>
+          <span class="parcours-marque" aria-hidden="true">5</span>
+          <span class="parcours-texte" data-champ="etape-texte[4]">Adhésion effective<span class="sr"> (à venir)</span></span>
+        </li>
+      </ol>
+      <p data-champ="parcours-phrase">Tant que le dossier n'est pas validé, il est impossible de commencer à nager.</p>
+      <p><a class="bouton bouton-ligne" href="reglement.html" data-champ="parcours-regler">Régler ma cotisation</a></p>
+    </section>
+    <section aria-labelledby="t-infos">
+      <h2 class="titre-bloc petit" id="t-infos">Mes informations</h2>
+      <dl class="carte-info profil-donnees">
+        <div><dt>Prénom</dt><dd>Prénom</dd></div>
+        <div><dt>Nom</dt><dd>Nom</dd></div>
+        <div><dt>Adresse e-mail</dt><dd>prenom.nom@example.com</dd></div>
+        <div><dt>Type de compte</dt><dd>Compte personnel</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="t-docs-profil">
+      <h2 class="titre-bloc petit" id="t-docs-profil">Documents à télécharger</h2>
+      <ul class="docs">
+          <li><a class="doc" href="https://example.com/documents/reglement-interieur.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></svg><span>Règlement intérieur</span><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          <li><a class="doc" href="https://example.com/documents/formulaire-licence-majeur-2026-remplissable.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></svg><span>Formulaire de licence majeur 2026</span><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          <li><a class="doc" href="https://example.com/documents/formulaire-licence-mineur-2026-remplissable.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></svg><span>Formulaire de licence mineur 2026</span><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      </ul>
+    </section>
+  </div>
+
+  <aside class="profil-infos carte-info" aria-labelledby="t-resultats">
+    <h2 class="titre-bloc petit" id="t-resultats">Mes résultats</h2>
+    <p>Retrouvez vos temps, vos classements et vos records personnels sur le site de la Fédération Française de Natation.</p>
+    <p><a class="bouton bouton-plein bouton-envoi" href="https://ffn.extranat.fr/webffn/nat_recherche.php?idact=nat" target="_blank" rel="noopener">Voir mes résultats sur le site de la FFN<span class="sr"> (site de la FFN, nouvel onglet)</span><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></p>
+  </aside>
+</div>
+</main>
+<footer class="pied">
+  <div class="cordes" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="images/logo-blanc.svg" alt="" width="120" height="120" loading="lazy">
+      <p class="pied-nom">Club de natation</p>
+      <p>Ville</p>
+    </div>
+    <nav aria-labelledby="t-pied-club">
+      <h2 class="pied-titre" id="t-pied-club">Le club</h2>
+      <ul class="pied-liens">
+          <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-saison">
+      <h2 class="pied-titre" id="t-pied-saison">Saison 2026/27</h2>
+      <ul class="pied-liens">
+          <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+          <li><a href="horaires.html">Horaires entraînements</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-autres">
+      <h2 class="pied-titre" id="t-pied-autres">Le reste du site</h2>
+      <ul class="pied-liens">
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          <li><a href="photos.html">Photos</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© 2027 Club de natation (exemple)</p>
+    <ul class="pied-liens pied-liens-ligne">
+          <li><a href="protection-des-donnees.html">Protection des données</a></li>
+          <li><a href="mentions-legales.html">Mentions Légales</a></li>
+      <li><a href="https://example.com/facebook" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></svg>Facebook<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      <li><a href="https://example.com/instagram" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg>Instagram<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+    </ul>
+    <p class="pied-maquette">Maquette de refonte, non officielle</p>
+  </div>
+</footer>
+
+<script src="essai.js?v=20261107-1" defer></script>
+<script src="script.js?v=20261107-1" defer></script>
+</body>
+</html>

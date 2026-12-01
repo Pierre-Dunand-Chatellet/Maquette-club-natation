@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rôles | Administration | Club de natation</title>
+<meta name="description" content="Maquette de site pour un club de natation (exemple)">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F1F4F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07111E" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="style.css?v=20261130-1">
+<script>document.documentElement.classList.add('js');try{var t=JSON.parse(localStorage.getItem('club-theme'));if(t&&t.css){var s=document.createElement('style');s.id='theme-perso';s.textContent=t.css;document.head.appendChild(s)}}catch(e){}</script>
+</head>
+<body>
+<a class="aller" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete-barre">
+    <a class="marque" href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/logo-blanc.svg">
+        <img src="images/logo.svg" alt="" width="120" height="120">
+      </picture>
+      <span class="marque-nom">Club de natation</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg><span>Menu</span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <ul class="menu-liens">
+        <li class="m-accueil"><a href="index.html">Accueil</a></li>
+        <li><details class="menu-groupe"><summary>Le club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe"><summary>Saison 2026/27<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+            <li><a href="horaires.html">Horaires entraînements</a></li>
+            <li><a href="calendrier.html">Calendrier</a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe droite"><summary>Articles et photos<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="articles.html">Articles</a></li>
+            <li><details class="menu-saison" open><summary>Photos 2026/2027<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+              <ul class="sous-saison">
+                <li><a href="photos.html">Tous les albums</a></li>
+              </ul></details></li>
+          </ul></details></li>
+        <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+        <li class="compte"><details class="menu-groupe droite"><summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Compte<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="profil.html">Mon profil</a></li>
+            <li><a href="admin.html" aria-current="true">Administration</a></li>
+            <li><a href="connexion.html">Connexion</a></li>
+            <li><a href="creer-un-compte.html">Créer un compte</a></li>
+          </ul></details></li>
+      </ul>
+      <div class="menu-compte">
+        <a class="bouton bouton-ligne" href="profil.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Mon profil</a>
+        <a class="bouton bouton-ligne" href="admin.html" aria-current="true"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Administration</a>
+        <a class="bouton bouton-ligne" href="connexion.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M141.66,133.66l-40,40a8,8,0,0,1-11.32-11.32L116.69,136H24a8,8,0,0,1,0-16h92.69L90.34,93.66a8,8,0,0,1,11.32-11.32l40,40A8,8,0,0,1,141.66,133.66ZM200,32H136a8,8,0,0,0,0,16h56V208H136a8,8,0,0,0,0,16h64a8,8,0,0,0,8-8V40A8,8,0,0,0,200,32Z"/></svg>Connexion</a>
+        <a class="bouton bouton-ligne" href="creer-un-compte.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg>Créer un compte</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="bandeau">
+  <div class="conteneur">
+    <ul class="tags-haut"><li><a href="admin.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M243.31,136,144,36.69A15.86,15.86,0,0,0,132.69,32H40a8,8,0,0,0-8,8v92.69A15.86,15.86,0,0,0,36.69,144L136,243.31a16,16,0,0,0,22.63,0l84.68-84.68a16,16,0,0,0,0-22.63Zm-96,96L48,132.69V48h84.69L232,147.31ZM96,84A12,12,0,1,1,84,72,12,12,0,0,1,96,84Z"/></svg>Administration</a></li></ul>
+    <h1>Rôles</h1>
+  </div>
+</section>
+
+<div class="conteneur admin">
+  <nav class="admin-onglets" aria-label="Administration"><ul><li><a href="admin.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Tableau de bord</a></li><li><a href="admin-pages.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V88H40V56Zm0,144H40V104H216v96Z"/></svg>Pages</a></li><li><a href="admin-articles.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg>Articles</a></li><li><a href="admin-calendrier.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></svg>Calendrier</a></li><li><a href="admin-photos.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></svg>Photos</a></li><li><a href="admin-membres.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Membres</a></li><li><a href="admin-emails.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>E-mails</a></li><li><a href="admin-roles.html" aria-current="page"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208,40H48A16,16,0,0,0,32,56v58.78c0,89.61,75.82,119.34,91,124.39a15.53,15.53,0,0,0,10,0c15.2-5.05,91-34.78,91-124.39V56A16,16,0,0,0,208,40Zm0,74.79c0,78.42-66.35,104.62-80,109.18-13.53-4.51-80-30.69-80-109.18V56H208ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.68l50.34-50.34a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></svg>Rôles</a></li><li><a href="admin-infos.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></svg>Infos du site</a></li></ul></nav>
+  <p class="note-maquette" role="note"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></svg><span>Réservé aux administrateurs du club. Maquette : accès libre, exemples fictifs, rien n'est enregistré sur le serveur (vos réglages restent dans ce navigateur).</span></p>
+  <section class="admin-gestion" aria-labelledby="t-roles">
+    <div class="admin-entete">
+      <h2 class="titre-bloc" id="t-roles">Rôles et droits</h2>
+    </div>
+    <p class="admin-aide">Chaque personne du club a un rôle (onglet Membres). Ici, on règle ce que chaque rôle peut faire dans l'administration. Maquette : les droits sont simulés dans ce navigateur ; sur un vrai site, c'est le serveur qui les vérifierait.</p>
+    <div class="succes" role="status" tabindex="-1" hidden><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></svg><p>Droits enregistrés dans l'essai.</p></div>
+    <section class="admin-bloc" aria-labelledby="t-role-essai">
+      <h3 class="titre-bloc petit" id="t-role-essai">Essayer l'administration avec un rôle</h3>
+      <p class="admin-aide petit">Choisissez un rôle : l'administration s'affiche comme la verrait cette personne (onglets, tuiles, pages refusées). Un message en haut de chaque page permet de revenir en administrateur.</p>
+      <form data-role-essai autocomplete="off">
+      <fieldset class="choix choix-grille">
+        <legend class="admin-legende">Voir l'administration en tant que</legend>
+        <div class="choix-option"><input type="radio" id="re-president" name="role-essai" value="president" checked><label for="re-president"><span>Président</span></label></div>
+        <div class="choix-option"><input type="radio" id="re-bureau" name="role-essai" value="bureau"><label for="re-bureau"><span>Bureau</span></label></div>
+        <div class="choix-option"><input type="radio" id="re-ca" name="role-essai" value="ca"><label for="re-ca"><span>Conseil d'administration</span></label></div>
+        <div class="choix-option"><input type="radio" id="re-officiel" name="role-essai" value="officiel"><label for="re-officiel"><span>Officiels</span></label></div>
+        <div class="choix-option"><input type="radio" id="re-parent" name="role-essai" value="parent"><label for="re-parent"><span>Parents</span></label></div>
+        <div class="choix-option"><input type="radio" id="re-nageur" name="role-essai" value="nageur"><label for="re-nageur"><span>Nageurs</span></label></div>
+      </fieldset>
+      </form>
+    </section>
+    <form class="admin-droits-form" data-admin data-droits method="post" autocomplete="off">
+      <h3 class="titre-bloc petit">Ce que chaque rôle peut faire</h3>
+      <fieldset class="admin-droits">
+        <legend>Président</legend>
+        <p class="admin-aide petit">Le président a toujours tous les droits : il ne peut pas être enfermé dehors.</p>
+        <label class="droit"><input type="checkbox" name="droit-president-voir" checked disabled><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-articles" checked disabled><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-pages" checked disabled><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-calendrier" checked disabled><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-photos" checked disabled><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-membres" checked disabled><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-cotisations" checked disabled><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-emails" checked disabled><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-site" checked disabled><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-president-roles" checked disabled><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <fieldset class="admin-droits">
+        <legend>Bureau</legend>
+        <label class="droit"><input type="checkbox" name="droit-bureau-voir"><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-articles"><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-pages"><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-calendrier"><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-photos"><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-membres"><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-cotisations"><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-emails"><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-site"><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-bureau-roles"><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <fieldset class="admin-droits">
+        <legend>Conseil d'administration</legend>
+        <label class="droit"><input type="checkbox" name="droit-ca-voir"><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-articles"><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-pages"><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-calendrier"><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-photos"><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-membres"><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-cotisations"><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-emails"><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-site"><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-ca-roles"><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <fieldset class="admin-droits">
+        <legend>Officiels</legend>
+        <label class="droit"><input type="checkbox" name="droit-officiel-voir"><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-articles"><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-pages"><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-calendrier"><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-photos"><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-membres"><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-cotisations"><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-emails"><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-site"><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-officiel-roles"><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <fieldset class="admin-droits">
+        <legend>Parents</legend>
+        <label class="droit"><input type="checkbox" name="droit-parent-voir"><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-articles"><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-pages"><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-calendrier"><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-photos"><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-membres"><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-cotisations"><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-emails"><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-site"><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-parent-roles"><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <fieldset class="admin-droits">
+        <legend>Nageurs</legend>
+        <label class="droit"><input type="checkbox" name="droit-nageur-voir"><span>Entrer dans l'administration</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-articles"><span>Écrire et publier des articles</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-pages"><span>Modifier les pages et le menu</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-calendrier"><span>Gérer le calendrier</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-photos"><span>Envoyer des photos</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-membres"><span>Voir et valider les membres</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-cotisations"><span>Voir les cotisations et les règlements</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-emails"><span>Modifier les messages automatiques</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-site"><span>Changer les infos du site</span></label>
+        <label class="droit"><input type="checkbox" name="droit-nageur-roles"><span>Changer les droits des rôles</span></label>
+      </fieldset>
+      <div class="admin-actions-bas"><button class="bouton bouton-plein" type="submit">Enregistrer les droits</button><button class="bouton bouton-ligne" type="button" data-droits-reinit>Remettre les droits du club</button></div>
+      <p class="admin-etat sr" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</div>
+</main>
+<footer class="pied">
+  <div class="cordes" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="images/logo-blanc.svg" alt="" width="120" height="120" loading="lazy">
+      <p class="pied-nom">Club de natation</p>
+      <p>Ville</p>
+    </div>
+    <nav aria-labelledby="t-pied-club">
+      <h2 class="pied-titre" id="t-pied-club">Le club</h2>
+      <ul class="pied-liens">
+          <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-saison">
+      <h2 class="pied-titre" id="t-pied-saison">Saison 2026/27</h2>
+      <ul class="pied-liens">
+          <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+          <li><a href="horaires.html">Horaires entraînements</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-autres">
+      <h2 class="pied-titre" id="t-pied-autres">Le reste du site</h2>
+      <ul class="pied-liens">
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          <li><a href="photos.html">Photos</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© 2027 Club de natation (exemple)</p>
+    <ul class="pied-liens pied-liens-ligne">
+          <li><a href="protection-des-donnees.html">Protection des données</a></li>
+          <li><a href="mentions-legales.html">Mentions Légales</a></li>
+      <li><a href="https://example.com/facebook" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></svg>Facebook<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      <li><a href="https://example.com/instagram" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg>Instagram<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+    </ul>
+    <p class="pied-maquette">Maquette de refonte, non officielle</p>
+  </div>
+</footer>
+
+<script src="essai.js?v=20261107-1" defer></script>
+<script src="script.js?v=20261107-1" defer></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modifier la page : Mon profil | Administration | Club de natation</title>
+<meta name="description" content="Maquette de site pour un club de natation (exemple)">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F1F4F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07111E" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="style.css?v=20261130-1">
+<script>document.documentElement.classList.add('js');try{var t=JSON.parse(localStorage.getItem('club-theme'));if(t&&t.css){var s=document.createElement('style');s.id='theme-perso';s.textContent=t.css;document.head.appendChild(s)}}catch(e){}</script>
+</head>
+<body>
+<a class="aller" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete-barre">
+    <a class="marque" href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/logo-blanc.svg">
+        <img src="images/logo.svg" alt="" width="120" height="120">
+      </picture>
+      <span class="marque-nom">Club de natation</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg><span>Menu</span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <ul class="menu-liens">
+        <li class="m-accueil"><a href="index.html">Accueil</a></li>
+        <li><details class="menu-groupe"><summary>Le club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe"><summary>Saison 2026/27<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+            <li><a href="horaires.html">Horaires entraînements</a></li>
+            <li><a href="calendrier.html">Calendrier</a></li>
+          </ul></details></li>
+        <li><details class="menu-groupe droite"><summary>Articles et photos<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="articles.html">Articles</a></li>
+            <li><details class="menu-saison" open><summary>Photos 2026/2027<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+              <ul class="sous-saison">
+                <li><a href="photos.html">Tous les albums</a></li>
+              </ul></details></li>
+          </ul></details></li>
+        <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+        <li class="compte"><details class="menu-groupe droite"><summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Compte<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <ul class="sous">
+            <li><a href="profil.html">Mon profil</a></li>
+            <li><a href="admin.html" aria-current="true">Administration</a></li>
+            <li><a href="connexion.html">Connexion</a></li>
+            <li><a href="creer-un-compte.html">Créer un compte</a></li>
+          </ul></details></li>
+      </ul>
+      <div class="menu-compte">
+        <a class="bouton bouton-ligne" href="profil.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Mon profil</a>
+        <a class="bouton bouton-ligne" href="admin.html" aria-current="true"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Administration</a>
+        <a class="bouton bouton-ligne" href="connexion.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M141.66,133.66l-40,40a8,8,0,0,1-11.32-11.32L116.69,136H24a8,8,0,0,1,0-16h92.69L90.34,93.66a8,8,0,0,1,11.32-11.32l40,40A8,8,0,0,1,141.66,133.66ZM200,32H136a8,8,0,0,0,0,16h56V208H136a8,8,0,0,0,0,16h64a8,8,0,0,0,8-8V40A8,8,0,0,0,200,32Z"/></svg>Connexion</a>
+        <a class="bouton bouton-ligne" href="creer-un-compte.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg>Créer un compte</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="bandeau">
+  <div class="conteneur">
+    <ul class="tags-haut"><li><a href="admin-pages.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M243.31,136,144,36.69A15.86,15.86,0,0,0,132.69,32H40a8,8,0,0,0-8,8v92.69A15.86,15.86,0,0,0,36.69,144L136,243.31a16,16,0,0,0,22.63,0l84.68-84.68a16,16,0,0,0,0-22.63Zm-96,96L48,132.69V48h84.69L232,147.31ZM96,84A12,12,0,1,1,84,72,12,12,0,0,1,96,84Z"/></svg>Pages</a></li></ul>
+    <h1>Page</h1>
+  </div>
+</section>
+
+<div class="conteneur admin">
+  <nav class="admin-onglets" aria-label="Administration"><ul><li><a href="admin.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Tableau de bord</a></li><li><a href="admin-pages.html" aria-current="page"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V88H40V56Zm0,144H40V104H216v96Z"/></svg>Pages</a></li><li><a href="admin-articles.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg>Articles</a></li><li><a href="admin-calendrier.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></svg>Calendrier</a></li><li><a href="admin-photos.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></svg>Photos</a></li><li><a href="admin-membres.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>Membres</a></li><li><a href="admin-emails.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>E-mails</a></li><li><a href="admin-roles.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208,40H48A16,16,0,0,0,32,56v58.78c0,89.61,75.82,119.34,91,124.39a15.53,15.53,0,0,0,10,0c15.2-5.05,91-34.78,91-124.39V56A16,16,0,0,0,208,40Zm0,74.79c0,78.42-66.35,104.62-80,109.18-13.53-4.51-80-30.69-80-109.18V56H208ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.68l50.34-50.34a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></svg>Rôles</a></li><li><a href="admin-infos.html"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></svg>Infos du site</a></li></ul></nav>
+  <p class="note-maquette" role="note"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></svg><span>Réservé aux administrateurs du club. Maquette : accès libre, exemples fictifs, rien n'est enregistré sur le serveur (vos réglages restent dans ce navigateur).</span></p>
+  <section class="admin-gestion" data-gestion data-mot="partie" aria-labelledby="t-edit">
+    <div class="admin-entete">
+      <h2 class="titre-bloc" id="t-edit" data-statut>Modifier la page : Mon profil</h2>
+    </div>
+    <p class="admin-aide petit">Cette page est nécessaire au site (comptes, accueil) : on peut la modifier, pas la supprimer.</p>
+    <div class="succes" role="status" tabindex="-1" hidden><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></svg><p>Maquette : les modifications ne sont pas enregistrées, rien n'est envoyé.</p></div>
+    <p class="admin-notice" role="status" hidden><span></span><button class="bouton bouton-ligne bouton-petit" type="button" data-annuler>Annuler</button></p>
+    <p class="sr" role="status" aria-live="polite" data-annonce></p>
+    <form class="editeur" data-admin data-page method="post" autocomplete="off">
+      <div class="editeur-principal">
+        <label class="admin-champ"><span>Titre de la page</span><input class="gros" type="text" name="titre-page" value="Mon profil" required data-titre-page></label>
+        <div class="admin-parties" data-lignes>
+      <section class="admin-partie" data-ligne data-nom="Parcours d&#x27;inscription" aria-labelledby="p-parcours">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre" id="p-parcours"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg>Parcours d'inscription</h3>
+          <div class="admin-partie-actions"><div class="choix-option compact"><input type="checkbox" id="af-parcours" name="afficher-parcours" value="oui" checked data-afficher><label for="af-parcours">Afficher sur la page</label></div></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Titre de la partie</span><input type="text" name="parcours-titre" value="Mon inscription 2026/2027"></label>        <ul class="admin-lignes forme-etapes" id="lignes-etapes" data-ordre aria-label="Étapes de l'inscription">
+<li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value="Test avec l&#x27;entraîneur"></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne : Test avec l&#x27;entraîneur</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne : Test avec l&#x27;entraîneur</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne : Test avec l&#x27;entraîneur</span></button></span></li>
+<li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value="Création du compte"></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne : Création du compte</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne : Création du compte</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne : Création du compte</span></button></span></li>
+<li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value="Formulaire en ligne, puis formulaire FFN rempli et renvoyé avec les justificatifs"></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne : Formulaire en ligne, puis form</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne : Formulaire en ligne, puis form</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne : Formulaire en ligne, puis form</span></button></span></li>
+<li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value="Vérification du dossier, puis règlement de la cotisation"></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne : Vérification du dossier, puis </span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne : Vérification du dossier, puis </span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne : Vérification du dossier, puis </span></button></span></li>
+<li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value="Adhésion effective"></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne : Adhésion effective</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne : Adhésion effective</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne : Adhésion effective</span></button></span></li>
+          <template><li class="admin-ligne" data-ligne><label class="admin-champ"><span>Étape</span><input type="text" name="etape-texte[]" value=""></label><span class="admin-ligne-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter cette ligne</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre cette ligne</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne</span></button></span></li></template>
+        </ul>
+        <button class="bouton bouton-ligne bouton-petit" type="button" data-ajouter="lignes-etapes"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="112" y="40" width="32" height="176" rx="12"/><rect x="40" y="112" width="176" height="32" rx="12"/></svg>Ajouter une étape</button><label class="admin-champ large"><span>Phrase sous les étapes</span><input type="text" name="parcours-phrase" value="Tant que le dossier n&#x27;est pas validé, il est impossible de commencer à nager."></label><label class="admin-champ large"><span>Texte du bouton de règlement</span><input type="text" name="parcours-regler" value="Régler ma cotisation"></label>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond-parcours" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte-parcours" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur-parcours" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace-parcours" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil-parcours" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+      <section class="admin-partie" data-ligne data-nom="Boutons du haut" aria-labelledby="p-boutons">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre" id="p-boutons"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>Boutons du haut</h3>
+          <div class="admin-partie-actions"><div class="choix-option compact"><input type="checkbox" id="af-boutons" name="afficher-boutons" value="oui" checked data-afficher><label for="af-boutons">Afficher sur la page</label></div></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Premier bouton</span><input type="text" name="profil-continuer" value="Continuer mon inscription"></label><label class="admin-champ"><span>Second bouton</span><input type="text" name="profil-deconnecter" value="Se déconnecter"></label><p class="admin-aide petit">Ils mènent à Inscriptions et à Connexion.</p>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond-boutons" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte-boutons" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur-boutons" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace-boutons" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil-boutons" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+      <section class="admin-partie" data-ligne data-nom="Les autres parties" aria-labelledby="p-autres">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre" id="p-autres"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg>Les autres parties</h3>
+          <div class="admin-partie-actions"></div>
+        </div>
+        <div class="admin-partie-corps">
+<p class="admin-aide petit">« Mes informations » montre les informations du compte de chaque membre : elles viennent de son compte.</p><p class="admin-aide petit">« Documents à télécharger » reprend ceux de la page Inscriptions. <a href="admin-page-inscriptions.html">Modifier les documents</a></p><p class="admin-aide petit">« Mes résultats » est un bouton vers le site de la Fédération Française de Natation (ffn.extranat.fr) : chaque nageur y retrouve ses temps et ses classements.</p>
+
+        </div>
+      </section>
+        </div>
+      <details class="admin-ajout-partie">
+        <summary class="bouton bouton-ligne"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="112" y="40" width="32" height="176" rx="12"/><rect x="40" y="112" width="176" height="32" rx="12"/></svg>Ajouter une partie</summary>
+        <ul class="admin-types"><li><button class="admin-type" type="button" data-nouvelle-partie="texte"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><rect x="32" y="104" width="128" height="16" rx="8"/><rect x="32" y="152" width="176" height="16" rx="8"/><rect x="32" y="200" width="112" height="16" rx="8"/></svg><strong>Texte</strong><span>Des paragraphes, des titres, des listes</span></button></li><li><button class="admin-type" type="button" data-nouvelle-partie="image"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M110.66,147.56a8,8,0,0,0-13.32,0L76.49,178.85l-9.76-15.18a8,8,0,0,0-13.46,0l-36,56A8,8,0,0,0,24,232H152a8,8,0,0,0,6.66-12.44ZM38.65,216,60,182.79l9.63,15a8,8,0,0,0,13.39.11l21-31.47L137.05,216Zm175-133.66-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v88a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216h-8a8,8,0,0,0,0,16h8a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Z"/></svg><strong>Image</strong><span>Une photo avec sa légende</span></button></li><li><button class="admin-type" type="button" data-nouvelle-partie="photos"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></svg><strong>Photos d'un album</strong><span>Les photos d'un album du club</span></button></li><li><button class="admin-type" type="button" data-nouvelle-partie="documents"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></svg><strong>Documents à télécharger</strong><span>Des PDF à télécharger</span></button></li><li><button class="admin-type" type="button" data-nouvelle-partie="bouton"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg><strong>Bouton</strong><span>Un bouton vers une page ou un site</span></button></li><li><button class="admin-type" type="button" data-nouvelle-partie="contact"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg><strong>Formulaire de contact</strong><span>Un formulaire pour écrire au club</span></button></li></ul>
+      </details>
+        <p class="admin-etat sr" role="status" aria-live="polite"></p>
+      </div>
+    <div class="editeur-cote">
+      <div class="admin-bloc">
+        <h3 class="titre-bloc petit">Dans le menu</h3>
+        <label class="admin-champ"><span>Où dans le menu</span><select name="menu" data-menu-select><option value="Barre du haut">Barre du haut</option><option value="Le club">Menu « Le club »</option><option value="Saison 2026/27">Menu « Saison 2026/27 »</option><option value="Articles et photos">Menu « Articles et photos »</option><option value="Compte" selected>Menu « Compte »</option><option value="Pas dans le menu">Pas dans le menu</option><option value="__nouveau__">Un nouveau menu déroulant…</option></select></label>
+        <div data-nouveau-menu hidden><label class="admin-champ"><span>Nom du nouveau menu</span><input type="text" name="menu-nouveau" value=""></label></div>
+        <label class="admin-champ"><span>Nom dans le menu</span><input type="text" name="menu-nom" value="Mon profil"></label>
+        <p class="admin-aide petit">Un menu déroulant vide disparaît du site tout seul.</p>
+      </div>
+      <div class="admin-bloc">
+        <h3 class="titre-bloc petit">Visibilité et adresse</h3>
+        <label class="admin-champ"><span>État</span><select name="etat"><option value="publiee" selected>Publiée</option><option value="brouillon">Brouillon (invisible pour les visiteurs)</option></select></label>
+        <label class="admin-champ"><span>Adresse de la page</span><input type="text" name="adresse" value="profil.html" readonly data-adresse></label>
+        <p class="admin-aide petit">L'adresse d'une page existante ne change pas : les liens qui y mènent continuent de marcher.</p>
+      </div>
+      <div class="editeur-actions"><button class="bouton bouton-plein" type="submit" data-message="Maquette : les modifications ne sont pas enregistrées, rien n'est envoyé.">Enregistrer</button><a class="bouton bouton-ligne" href="profil.html">Voir la page</a><a class="bouton bouton-ligne" href="admin-pages.html">Annuler</a></div>
+    </div>
+    </form>
+  <template id="partie-texte">
+      <section class="admin-partie" data-ligne data-type="texte" data-nom="Partie « Texte »" aria-label="Partie « Texte »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><rect x="32" y="104" width="128" height="16" rx="8"/><rect x="32" y="152" width="176" height="16" rx="8"/><rect x="32" y="200" width="112" height="16" rx="8"/></svg>Texte</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Texte »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Texte »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Texte »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Titre de la partie (facultatif)</span><input type="text" name="partie-titre[]" value=""></label><div class="admin-champ"><label data-etiquette-editeur>Texte</label><textarea name="partie-texte[]" rows="8" data-editeur></textarea></div>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  <template id="partie-image">
+      <section class="admin-partie" data-ligne data-type="image" data-nom="Partie « Image »" aria-label="Partie « Image »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M110.66,147.56a8,8,0,0,0-13.32,0L76.49,178.85l-9.76-15.18a8,8,0,0,0-13.46,0l-36,56A8,8,0,0,0,24,232H152a8,8,0,0,0,6.66-12.44ZM38.65,216,60,182.79l9.63,15a8,8,0,0,0,13.39.11l21-31.47L137.05,216Zm175-133.66-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v88a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216h-8a8,8,0,0,0,0,16h8a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Z"/></svg>Image</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Image »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Image »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Image »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<div class="admin-duo"><figure class="apercu-image" data-apercu><img src="data:," alt="" width="800" height="450" hidden><figcaption>Aucune image choisie</figcaption></figure><div class="admin-duo-champs"><label class="bouton bouton-ligne bouton-petit fichier"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M110.66,147.56a8,8,0,0,0-13.32,0L76.49,178.85l-9.76-15.18a8,8,0,0,0-13.46,0l-36,56A8,8,0,0,0,24,232H152a8,8,0,0,0,6.66-12.44ZM38.65,216,60,182.79l9.63,15a8,8,0,0,0,13.39.11l21-31.47L137.05,216Zm175-133.66-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v88a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216h-8a8,8,0,0,0,0,16h8a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Z"/></svg>Choisir une image<input type="file" accept="image/*" data-apercu-image></label><label class="admin-champ"><span>Description de l'image (lue par les lecteurs d'écran)</span><input type="text" name="image-alt[]" value=""></label><label class="admin-champ"><span>Légende (facultatif)</span><input type="text" name="image-legende[]" value=""></label></div></div>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  <template id="partie-photos">
+      <section class="admin-partie" data-ligne data-type="photos" data-nom="Partie « Photos d&#x27;un album »" aria-label="Partie « Photos d&#x27;un album »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></svg>Photos d'un album</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Photos d&#x27;un album »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Photos d&#x27;un album »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Photos d&#x27;un album »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Titre de la partie (facultatif)</span><input type="text" name="photos-titre[]" value=""></label><label class="admin-champ"><span>Album</span><select name="photos-album[]"><option value="">Choisir un album</option><option value="photos.html">Album d&#x27;exemple (6 photos)</option></select></label><p class="admin-aide petit">Pour ajouter des photos à un album : <a href="admin-photos.html">Envoyer des photos</a></p>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  <template id="partie-documents">
+      <section class="admin-partie" data-ligne data-type="documents" data-nom="Partie « Documents à télécharger »" aria-label="Partie « Documents à télécharger »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></svg>Documents à télécharger</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Documents à télécharger »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Documents à télécharger »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Documents à télécharger »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Titre de la partie</span><input type="text" name="docs-titre[]" value="Documents à télécharger"></label>        <ul class="admin-lignes forme-docs" aria-label="Documents">
+
+          <template><li class="admin-ligne" data-ligne><label class="admin-champ"><span>Nom du document</span><input type="text" name="doc-titre[]" value=""></label><label class="admin-champ"><span>Fichier (PDF)</span><input type="file" name="doc-fichier[]" accept="application/pdf"></label><button class="bouton bouton-ligne bouton-petit" type="button" data-retirer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> cette ligne</span></button></li></template>
+        </ul>
+        <button class="bouton bouton-ligne bouton-petit" type="button" data-ajouter=""><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="112" y="40" width="32" height="176" rx="12"/><rect x="40" y="112" width="176" height="32" rx="12"/></svg>Ajouter un document</button>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  <template id="partie-bouton">
+      <section class="admin-partie" data-ligne data-type="bouton" data-nom="Partie « Bouton »" aria-label="Partie « Bouton »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>Bouton</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Bouton »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Bouton »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Bouton »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Texte du bouton</span><input type="text" name="bouton-texte[]" value="" required></label><label class="admin-champ"><span>Le bouton mène à</span><select name="bouton-cible[]"><option value="">Aucune page</option><optgroup label="Pages"><option value="index.html">Accueil</option><option value="inscriptions.html">Inscriptions 2026/2027</option><option value="horaires.html">Horaires entraînements</option><option value="calendrier.html">Calendrier</option><option value="articles.html">Articles</option><option value="profil.html">Mon profil</option><option value="connexion.html">Connexion</option><option value="creer-un-compte.html">Créer un compte</option><option value="mot-de-passe-oublie.html">Mot de passe oublié</option><option value="reglement.html">Règlement de la cotisation</option><option value="contact.html">Contact</option><option value="photos.html">Photos saison 2026/2027</option><option value="mentions-legales.html">Mentions Légales</option><option value="protection-des-donnees.html">Protection des données</option><option value="categorie-actualites.html">Actualités</option><option value="categorie-en-ligne.html">En ligne</option></optgroup><optgroup label="Articles"><option value="article-1-article-d-exemple.html">Article d&#x27;exemple</option><option value="article-2-journee-du-club-exemple.html">Journée du club (exemple)</option><option value="article-3-competition-regionale-exemple.html">Compétition régionale (exemple)</option></optgroup></select></label><label class="admin-champ large"><span>Ou l'adresse d'un autre site (facultatif)</span><input type="url" name="bouton-adresse[]" value="" inputmode="url" spellcheck="false" placeholder="https://"></label>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  <template id="partie-contact">
+      <section class="admin-partie" data-ligne data-type="contact" data-nom="Partie « Formulaire de contact »" aria-label="Partie « Formulaire de contact »">
+        <div class="admin-partie-tete">
+          <h3 class="admin-partie-titre"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>Formulaire de contact</h3>
+          <div class="admin-partie-actions"><button class="admin-fleche" type="button" data-monter><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg><span class="sr">Monter la partie : Partie « Formulaire de contact »</span></button><button class="admin-fleche" type="button" data-descendre><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg><span class="sr">Descendre la partie : Partie « Formulaire de contact »</span></button><button class="bouton bouton-ligne bouton-petit" type="button" data-supprimer><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Supprimer<span class="sr"> la partie : Partie « Formulaire de contact »</span></button></div>
+        </div>
+        <div class="admin-partie-corps">
+<label class="admin-champ"><span>Titre du formulaire</span><input type="text" name="contact-titre[]" value="Contact"></label><label class="admin-champ"><span>Adresse qui reçoit les messages</span><input type="email" name="contact-adresse[]" value="bureau@example.com" inputmode="email" spellcheck="false"></label><label class="admin-champ"><span>Texte du bouton</span><input type="text" name="contact-bouton[]" value="Envoyer"></label>
+          <details class="admin-style">
+            <summary><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><rect x="32" y="56" width="192" height="16" rx="8"/><circle cx="92" cy="64" r="28"/><rect x="32" y="120" width="192" height="16" rx="8"/><circle cx="168" cy="128" r="28"/><rect x="32" y="184" width="192" height="16" rx="8"/><circle cx="112" cy="192" r="28"/></svg>Style de cette partie</summary>
+            <div class="admin-champs">
+              <label class="admin-champ"><span>Fond</span><select name="style-fond[]" data-style="fond"><option value="aucun">Aucun</option><option value="clair">Clair</option><option value="fonce">Foncé</option><option value="principale">Couleur du club</option></select></label>
+              <label class="admin-champ"><span>Texte</span><select name="style-texte[]" data-style="texte"><option value="gauche">À gauche</option><option value="centre">Centré</option></select></label>
+              <label class="admin-champ"><span>Largeur</span><select name="style-largeur[]" data-style="largeur"><option value="normale">Normale</option><option value="large">Large</option><option value="pleine">Pleine largeur</option></select></label>
+              <label class="admin-champ"><span>Espace autour</span><select name="style-espace[]" data-style="espace"><option value="serre">Serré</option><option value="normal">Normal</option><option value="large">Large</option></select></label>
+              <label class="admin-champ"><span>S'affiche</span><select name="style-appareil[]" data-style="appareil"><option value="tous">Partout</option><option value="ordinateur">Sur ordinateur seulement</option><option value="telephone">Sur téléphone seulement</option></select></label>
+            </div>
+            <div class="admin-style-apercu" aria-hidden="true" data-fond="aucun" data-texte="gauche" data-largeur="normale" data-espace="normal"><p>Aperçu du style choisi</p></div>
+          </details>
+        </div>
+      </section>
+  </template>
+  </section>
+</div>
+</main>
+<footer class="pied">
+  <div class="cordes" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="images/logo-blanc.svg" alt="" width="120" height="120" loading="lazy">
+      <p class="pied-nom">Club de natation</p>
+      <p>Ville</p>
+    </div>
+    <nav aria-labelledby="t-pied-club">
+      <h2 class="pied-titre" id="t-pied-club">Le club</h2>
+      <ul class="pied-liens">
+          <li><a href="https://example.com/records" target="_blank" rel="noopener">Records du club<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-saison">
+      <h2 class="pied-titre" id="t-pied-saison">Saison 2026/27</h2>
+      <ul class="pied-liens">
+          <li><a href="inscriptions.html">Inscriptions 2026/2027</a></li>
+          <li><a href="horaires.html">Horaires entraînements</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-pied-autres">
+      <h2 class="pied-titre" id="t-pied-autres">Le reste du site</h2>
+      <ul class="pied-liens">
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="https://example.com/boutique" target="_blank" rel="noopener">Boutique en ligne<svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg><span class="sr"> (site du club, nouvel onglet)</span></a></li>
+          <li><a href="photos.html">Photos</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© 2027 Club de natation (exemple)</p>
+    <ul class="pied-liens pied-liens-ligne">
+          <li><a href="protection-des-donnees.html">Protection des données</a></li>
+          <li><a href="mentions-legales.html">Mentions Légales</a></li>
+      <li><a href="https://example.com/facebook" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></svg>Facebook<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+      <li><a href="https://example.com/instagram" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg>Instagram<span class="sr"> (site du club, nouvel onglet)</span></a></li>
+    </ul>
+    <p class="pied-maquette">Maquette de refonte, non officielle</p>
+  </div>
+</footer>
+
+<script src="essai.js?v=20261107-1" defer></script>
+<script src="script.js?v=20261107-1" defer></script>
+</body>
+</html>
